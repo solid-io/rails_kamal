@@ -7,7 +7,7 @@ image: your-user/rails_kamal
 # Deploy to these servers.
 servers:
   web:
-    - 192.168.0.1
+    - 54.234.209.103
   # job:
   #   hosts:
   #     - 192.168.0.1
