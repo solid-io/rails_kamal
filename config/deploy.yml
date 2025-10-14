@@ -50,8 +50,7 @@ env:
     # WEB_CONCURRENCY: 2
 
     # RDS PostgreSQL database configuration
-    # DB_HOST will be set once RDS instance is available
-    DB_HOST: rails-kamal-db.XXXXXXXXXX.us-east-1.rds.amazonaws.com
+    DB_HOST: rails-kamal-db.ckxkwo86qpvy.us-east-1.rds.amazonaws.com
 
     # Log everything from Rails
     # RAILS_LOG_LEVEL: debug
